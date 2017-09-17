@@ -1,8 +1,8 @@
-## What is Modele?
+### What is Modele?
 
 Modele is a Javascript library that allow create (smart) models and connect them on server with a RESTful interface.
 
-## What can I do with Modele?
+### What can I do with Modele?
 
 A model has...
 
