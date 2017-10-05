@@ -9,21 +9,23 @@ const Person = new Modele({
   // api: { ... }
   // associations: { ... }
 
-  attributes: {
-    defaults: {
-      is_client: false
-    },
+  data: {
+    return {
+      createdAt: new Date()
+    }
+  }
 
-    validates: {
+  validates: {
+    onSave: {
       email: {
         presence: true
       }
-    },
+    }
+  },
 
-    computed: {
-      full_name() {
-        `#{this.name} #{this.surname}`
-      }
+  computed: {
+    fullName() {
+      `#{this.name} #{this.surname}`
     }
   },
 
