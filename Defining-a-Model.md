@@ -3,17 +3,17 @@ The Modele class works like a Model (*Model-View-Controller*). An example class 
 ``` js
 import Modele from 'modele'
 
-const Person = new Modele({
-  name: 'Person',
+const User = new Modele({
+  name: 'User',
 
   // api: { ... }
   // associations: { ... }
 
-  data: {
+  data: function () {
     return {
       createdAt: new Date()
     }
-  }
+  },
 
   validates: {
     onSave: {
