@@ -1,9 +1,3 @@
-<p align="center">
-[![CircleCI](https://img.shields.io/circleci/project/alexandremagro/modele.svg)](https://circleci.com/gh/alexandremagro/modele) [![Codecov](https://img.shields.io/codecov/c/github/alexandremagro/modele.svg)](https://codecov.io/gh/alexandremagro/modele)
-[![npm](https://img.shields.io/npm/dt/modele.svg)](https://www.npmjs.com/package/modele)
-[![npm](https://img.shields.io/npm/v/modele.svg)](https://www.npmjs.com/package/modele)
-[![GitHub license](https://img.shields.io/github/license/alexandremagro/modele.svg)](https://github.com/alexandremagro/modele/blob/master/LICENSE)
-</p>
 ### What is Modele?
 
 Modele is a client-side representation of a Model or Resource. Use as Models with RESTful API, client-side validators, default and computed properties, and methods. 
