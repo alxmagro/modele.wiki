@@ -1,3 +1,5 @@
+*Legacy docs for 0.7.\**
+
 ### What is Modele?
 
 Modele is a client-side representation of a Model or Resource. Use as Models with RESTful API, client-side validators, default and computed properties, and methods. 
