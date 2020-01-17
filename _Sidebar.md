@@ -1,7 +1,7 @@
-# v2.x
+# ver 2.x
 
 
-# v1.x
+# ver 1.x
 
 - [Introduction](/)
 - [Initializing a Model](initializing.md)
