@@ -1,5 +1,6 @@
 **Version 2.x**
 
+*Coming soon...*
 
 **Version 1.x**
 
