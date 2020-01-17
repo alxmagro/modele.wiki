@@ -1,13 +1,13 @@
-Version 2.x
+**Version 2.x**
 
 
-Version 1.x
+**Version 1.x**
 
-- [[Introduction|v1.x. Introduction]]
-- [Initializing a Model](initializing.md)
-- [Options](options.md)
-- [Data access](data-access.md)
-- [Mutators](mutators.md)
-- [Validation](validation.md)
-- [Actions](actions.md)
-- [API](api.md)
+- [[Introduction|v1. Introduction]]
+- [[Initializing a Model|v1. Initializing a Model]]
+- [[Options|v1. Options]]
+- [[Data access|v1. Data access]]
+- [[Mutators|v1. Mutators]]
+- [[Validation|v1. Validation]]
+- [[Actions|v1. Actions]]
+- [[API|v1. API]]
