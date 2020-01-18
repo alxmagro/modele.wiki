@@ -1,6 +1,7 @@
 **Version 2.x** (Comming soon)
 
 - [[Get Started|v2.-Gettings-Started]]
+- [[Migrating from v1.1.0|v2.-Migrating-from-v1.1.0]]
 - [[API Requests|v2.-API-Requests]]
 - [[Mutations|v2.-Mutations]]
 - [[Validations|v2.-Validations]]
