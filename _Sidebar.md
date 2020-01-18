@@ -1,4 +1,4 @@
-**Version 2.x**
+**Version 2.x** (Comming soon)
 
 - [[Get Started|v2.-Gettings-Started]]
 
