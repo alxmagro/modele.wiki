@@ -1,11 +1,9 @@
 **Version 2.x** (Comming soon)
 
 - [[Get Started|v2.-Gettings-Started]]
-
-Validations
-
-- How it works
-- Custom validations
+- [[API Requests|v2.-API-Requests]]
+- [[Mutations|v2.-Mutations]]
+- [[Validations|v2.-Validations]]
 
 Bult-in validations
 
