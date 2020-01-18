@@ -5,7 +5,6 @@
 - [[API Requests|v2.-API-Requests]]
 - [[Mutations|v2.-Mutations]]
 - [[Validations|v2.-Validations]]
-- [[Bult-in validations|v2.-Bult-in-validations]]
 
 API
 
