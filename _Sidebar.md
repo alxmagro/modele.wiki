@@ -2,6 +2,25 @@
 
 - [[Get Started|v2.-Gettings-Started]]
 
+Validations
+
+- How it works
+- Custom validations
+
+Bult-in validations
+
+- [[Absence|HERE]]
+- [[Acceptance|HERE]]
+- [[Confirmation|HERE]]
+- [[Date|HERE]]
+- [[Exclusion|HERE]]
+- [[Format|HERE]]
+- [[Future|HERE]]
+- [[Inclusion|HERE]]
+- [[Length|HERE]]
+- [[Past|HERE]]
+- [[Presence|HERE]]
+
 API
 
 - [[#options|HERE]]
