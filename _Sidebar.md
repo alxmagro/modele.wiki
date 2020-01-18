@@ -2,6 +2,25 @@
 
 - [[Get Started|v2.-Gettings-Started]]
 
+API
+
+- [[#options|HERE]]
+- [[#mutations|HERE]]
+- [[#request|HERE]]
+- [[#validation|HERE]]
+- [[#url|HERE]]
+- [[#toQuery|HERE]]
+- [[#get|HERE]]
+- [[#create|HERE]]
+- [[#update|HERE]]
+- [[#delete|HERE]]
+- [[.$errors|HERE]]
+- [[.$pending|HERE]]
+- [[.$validate|HERE]]
+- [[.$validateProperty|HERE]]
+- [[.$wait|HERE]]
+- [[.toJSON|HERE]]
+
 **Version 1.x**
 
 - [[Introduction|v1. Introduction]]
