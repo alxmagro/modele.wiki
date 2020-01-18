@@ -5,20 +5,7 @@
 - [[API Requests|v2.-API-Requests]]
 - [[Mutations|v2.-Mutations]]
 - [[Validations|v2.-Validations]]
-
-Bult-in validations
-
-- [[Absence|HERE]]
-- [[Acceptance|HERE]]
-- [[Confirmation|HERE]]
-- [[Date|HERE]]
-- [[Exclusion|HERE]]
-- [[Format|HERE]]
-- [[Future|HERE]]
-- [[Inclusion|HERE]]
-- [[Length|HERE]]
-- [[Past|HERE]]
-- [[Presence|HERE]]
+- [[Bult-in validations|v2.-Bult-in-validations]]
 
 API
 
