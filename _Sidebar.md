@@ -22,8 +22,9 @@ API
 - [[#delete|HERE]]
 - [[.$errors|HERE]]
 - [[.$pending|HERE]]
+- [[.$validations|HERE]]
 - [[.$validate|HERE]]
-- [[.$validateProperty|HERE]]
+- [[.$validateProp|HERE]]
 - [[.$wait|HERE]]
 - [[.toJSON|HERE]]
 
