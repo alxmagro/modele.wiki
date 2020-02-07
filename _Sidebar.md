@@ -20,13 +20,13 @@ API
 - [[#create|v2.-Model.create]]
 - [[#update|v2.-Model.update]]
 - [[#delete|v2.-Model.delete]]
-- [[.$errors|HERE]]
-- [[.$pending|HERE]]
-- [[.$validations|HERE]]
-- [[.$validate|HERE]]
-- [[.$validateProp|HERE]]
-- [[.$wait|HERE]]
-- [[.toJSON|HERE]]
+- [[.$errors|v2.-Model.$errors]]
+- [[.$pending|v2.-Model.$pending]]
+- [[.$validations|v2.-Model.$validations]]
+- [[.$validate|v2.-Model.$validate]]
+- [[.$validateProp|v2.-Model.$validateProp]]
+- [[.$wait|v2.-Model.$wait]]
+- [[.toJSON|v2.-Model.toJSON]]
 
 **Version 1.x**
 
