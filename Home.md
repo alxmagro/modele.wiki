@@ -1,1 +1,1 @@
-Visit https://alexandremagro.github.io/modele.
+Welcome to Modele Wiki, use the sidebar to get started.
