@@ -21,6 +21,7 @@ API
 - [[#update|v2.-Model.update]]
 - [[#delete|v2.-Model.delete]]
 - [[.$errors|v2.-Model.$errors]]
+- [[.$mutated|v2.-Model.$mutated]]
 - [[.$pending|v2.-Model.$pending]]
 - [[.$validations|v2.-Model.$validations]]
 - [[.$validate|v2.-Model.$validate]]
