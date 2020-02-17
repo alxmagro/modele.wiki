@@ -4,7 +4,7 @@ Guide
 
 - [[Get Started|v2.-Gettings-Started]]
 - [[Migrating from v1.1.1|v2.-Migrating-from-v1.1.1]]
-- [[API Requests|v2.-API-Requests]]
+- [[Rest API|v2.-Rest-API]]
 - [[Mutations|v2.-Mutations]]
 - [[Validations|v2.-Validations]]
 
