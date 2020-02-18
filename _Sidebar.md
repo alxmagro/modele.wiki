@@ -24,7 +24,7 @@ API
 - [[.$errors|v2.-Model.$errors]]
 - [[.$mutated|v2.-Model.$mutated]]
 - [[.$pending|v2.-Model.$pending]]
-- [[.$validations|v2.-Model.$validations]]
+- [[.$rules|v2.-Model.$rules]]
 - [[.$validate|v2.-Model.$validate]]
 - [[.$validateProp|v2.-Model.$validateProp]]
 - [[.$wait|v2.-Model.$wait]]
