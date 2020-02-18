@@ -1,4 +1,4 @@
-**Version 2.x** (Comming soon)
+**Version 2.x**
 
 Guide
 
