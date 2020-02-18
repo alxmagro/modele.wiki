@@ -10,12 +10,13 @@ Guide
 
 API
 
-- [[#options|v2.-Model.options]]
+- [[#setup|v2.-Model.setup]]
 - [[#mutations|v2.-Model.mutations]]
 - [[#request|v2.-Model.request]]
 - [[#validation|v2.-Model.validation]]
 - [[#url|v2.-Model.url]]
 - [[#toQuery|v2.-Model.toQuery]]
+- [[#options|v2.-Model.options]]
 - [[#get|v2.-Model.get]]
 - [[#create|v2.-Model.create]]
 - [[#update|v2.-Model.update]]
