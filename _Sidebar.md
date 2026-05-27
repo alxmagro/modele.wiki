@@ -1,6 +1,6 @@
 **Version 2.x**
 
-Guide
+# Guide
 
 - [[Migrating from v1.1.1|v2.-Migrating-from-v1.1.1]]
 - [[Rest API|v2.-Rest-API]]
